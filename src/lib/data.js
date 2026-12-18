@@ -21,6 +21,19 @@ export const COURSES = {
         languages: LANGUAGES,
         duration: '14 mins',
         category: 'Hair Care'
+    },
+    'hair-treatment': {
+        title: 'Hair Treatment',
+        subtitle: 'Targeted treatments for healthier, more resilient hair.',
+        blurb: 'Explore professional hair treatments with expert guidance in your preferred language.',
+        languages: {
+            'en': { ...LANGUAGES.en, videoId: 'MTRBH_kb9IA' },
+            'ml': { ...LANGUAGES.ml, videoId: '0g7z_nX8Bro' },
+            'hi': { ...LANGUAGES.hi, videoId: 'GNPraEVqt5o' },
+            'ta': { ...LANGUAGES.ta, videoId: 'M7IViq9Yhk4' }
+        },
+        duration: '14 mins',
+        category: 'Hair Treatment'
     }
 };
 

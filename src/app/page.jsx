@@ -38,6 +38,16 @@ export default function Home() {
               </div>
             </Link>
           </div>
+          <div className="col-md-8 col-lg-6">
+            <Link className="collection-card text-decoration-none" href="/course/hair-treatment">
+              <div className="collection-card-inner">
+                <div className="icon-wrap"><i className="bi bi-droplet-half"></i></div>
+                <h2>{COURSES['hair-treatment'].title}</h2>
+                <p>{COURSES['hair-treatment'].blurb}</p>
+                <span className="learn-more">Discover the collection</span>
+              </div>
+            </Link>
+          </div>
         </div>
       </section>
     </>
