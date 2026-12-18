@@ -13,6 +13,7 @@ export default function VideoPage({ params }) {
     notFound();
   }
   
+  const autoplayParams = courseId === 'hair-treatment' ? '&autoplay=1&mute=1' : '';
   const videoRef = useRef(null);
   
   useEffect(() => {
@@ -69,9 +70,9 @@ export default function VideoPage({ params }) {
             <iframe
               ref={videoRef}
               className="video-embed"
-              src={`https://www.youtube-nocookie.com/embed/${course.languages[language].videoId}?controls=1&rel=0&playsinline=1&iv_load_policy=3&enablejsapi=1`}
+              src={`https://www.youtube-nocookie.com/embed/${course.languages[language].videoId}?controls=1&rel=0&playsinline=1&iv_load_policy=3&enablejsapi=1${autoplayParams}`}
               title={`${course.languages[language].label} ${course.title} video`}
-              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             />
           </div>
